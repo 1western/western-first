@@ -1,3 +1,5 @@
+number = int(input("Enter a number  (>=100) : "))
+
 a = number // 100
 b = number // 10 % 10
 c = number % 10
